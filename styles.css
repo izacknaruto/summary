@@ -1,0 +1,116 @@
+.heebo-uniquifier {
+  font-family: "Heebo", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+body {
+    background-color: hsl(225, 100%, 94%);
+    background-image: url(./images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Heebo', sans-serif;
+}
+
+.card {
+    background-color: white;
+    max-width: 400px;
+    width: 100%;
+    overflow: hidden;/* empêche l'image de dépasser */
+    border-radius: 20px;
+}
+
+.hero img {
+    width: 100%;/* l'image s'adapte à la largeur de la card */
+    display: block;/* enlève l'espace blanc sous l'image */
+}
+
+.section-text {
+    padding: 0 2rem;
+}
+
+.section-text h1 {
+    font-family: 'Outfit', sans-serif;
+    color: hsl(223, 47%, 23%);
+    text-align: center;
+}
+
+.section-text p {
+    font-family: 'Inter',sans-serif;
+    color: hsl(224, 23%, 55%);
+    text-align: center;
+}
+
+.tarifs-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsl(225, 100%, 97%);
+    border-radius: 12px;
+    padding: 1rem;
+    margin: 0 2rem;
+}
+
+.plan-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+}
+
+.plan-name {
+    color: hsl(223, 47%, 23%);
+    font-weight: 700;
+
+}
+
+.plan-price {
+    color: hsl(224, 23%, 55%);
+}
+
+.plan-name, .plan-price {
+    margin: 0;
+}
+
+.end-section {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.btn-proceed {
+    width: 100%;
+    padding: 0.9rem; /* hauteur du bouton en rem */
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px; /* px pour les coins */
+    cursor: pointer;
+    margin: 16px;
+    margin-bottom: 7px;
+}
+
+.end-section a {
+    color: hsl(224, 23%, 55%);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.end-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 2rem;
+}
+    
+    
+    
+    
+    
